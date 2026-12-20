@@ -2,31 +2,31 @@ module code.cloudfoundry.org/existingvolumebroker
 
 require (
 	code.cloudfoundry.org/brokerapi/v13 v13.0.25
-	code.cloudfoundry.org/clock v1.99.0
-	code.cloudfoundry.org/goshims v0.124.0
-	code.cloudfoundry.org/lager/v3 v3.98.0
-	code.cloudfoundry.org/service-broker-store v0.185.0
-	code.cloudfoundry.org/volume-mount-options v0.177.0
+	code.cloudfoundry.org/clock v1.100.0
+	code.cloudfoundry.org/goshims v0.125.0
+	code.cloudfoundry.org/lager/v3 v3.99.0
+	code.cloudfoundry.org/service-broker-store v0.186.0
+	code.cloudfoundry.org/volume-mount-options v0.178.0
 	github.com/google/gofuzz v1.2.0
 	github.com/maxbrunsfeld/counterfeiter/v6 v6.12.2
-	github.com/onsi/ginkgo/v2 v2.37.0
-	github.com/onsi/gomega v1.45.0
+	github.com/onsi/ginkgo/v2 v2.39.1
+	github.com/onsi/gomega v1.47.1
 	github.com/tedsuo/ifrit v0.0.0-20260908181113-dd353a7daa27
 )
 
 require (
-	code.cloudfoundry.org/credhub-cli v0.0.0-20261207140233-f28521a85e19 // indirect
+	code.cloudfoundry.org/credhub-cli v0.0.0-20261214140243-0105f3e324cb // indirect
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
 	github.com/cloudfoundry/go-socks5 v0.0.0-20250423223041-4ad5fea42851 // indirect
 	github.com/cloudfoundry/socks5-proxy v0.2.200 // indirect
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-task/slim-sprig/v3 v3.0.0 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
-	github.com/google/pprof v0.0.0-20261211224611-a146631e369a // indirect
+	github.com/google/pprof v0.0.0-20261213200306-ca7c90aa472b // indirect
 	github.com/hashicorp/go-version v1.9.0 // indirect
 	github.com/openzipkin/zipkin-go v0.4.3 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
-	golang.org/x/crypto v0.61.0 // indirect
+	golang.org/x/crypto v0.62.0 // indirect
 	golang.org/x/mod v0.44.0 // indirect
 	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
